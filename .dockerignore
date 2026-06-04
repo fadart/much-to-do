@@ -1,0 +1,45 @@
+# Version control
+.git
+.gitignore
+
+# Local dev environment file (never bake secrets into images)
+Server/MuchToDo/.env
+
+# Documentation
+*.md
+
+# Test files
+*_test.go
+testdata/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts (we build inside Docker)
+/bin/
+/dist/
+/tmp/
+Server/MuchToDo/build-output.txt
+
+# Docker files themselves
+Dockerfile*
+docker-compose*
+
+# Kubernetes manifests
+kubernetes/
+
+# Scripts
+scripts/
+
+# Evidence folder
+evidence/
+
+# MongoDB keyfile
+Server/MuchToDo/mongodb.key
